@@ -59,13 +59,13 @@
 
 <br>
 <p align="center">
-  <img src="assets/screenshot-2.png" alt="Пример смены фона на категории 1" width="100%" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="assets/screenshot-2.jpg" alt="Пример смены фона на категории 1" width="100%" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
   <br><em>Пример отображения фонового изображения на странице тестовой рубрики</em>
 </p>
 
 <br>
 <p align="center">
-  <img src="assets/screenshot-3.png" alt="Пример смены фона на категории 2" width="100%" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="assets/screenshot-3.jpg" alt="Пример смены фона на категории 2" width="100%" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
   <br><em>Второй пример кастомизации дизайна для другой категории сайта</em>
 </p>
 
